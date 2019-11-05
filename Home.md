@@ -20,3 +20,5 @@ Each of the components has its own repository. All the repositories are currentl
 |NEMS        |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS.git)|
 |- NCEPLIBS-pyprodutil    |  [https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil](https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil)|
 |stochastic_physics |       [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
+
+In the table, the left column shows the component names and the right column shows the component repositories which are pointing to the authoritative repositories. The ufs-s2s-model currently uses git submodule to manage the sub-components. Developers may need to work with several components at the same time and need to get their changes committed to the components' authoritative repositories. To do that, developers need to follow the code management practices of the authoritative repositories. Once the component authoritative repositories have been updated, the changes will be brought into the ufs-s2s-model repository by its code managers.
