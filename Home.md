@@ -4,7 +4,7 @@ The ufs-s2s-model contains atmosphere, ocean, and sea ice components as well as 
 
 Documentation for the ufs-s2s-model is under development.
 
-## The ufs-s2a-model Hierarchical Repository Structure
+## The ufs-s2s-model Hierarchical Repository Structure
 Each of the components has its own repository. All the repositories are currently located in GitHub with public access to the broad community. Below is the ufs-s2s-model hierarchical repository structure:
 
 | Hierarchy of repositories        |      Authoritative URLs      |                        
