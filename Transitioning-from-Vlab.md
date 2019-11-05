@@ -5,7 +5,7 @@ who previously used the code now in ufs-s2s-model when it was in the Vlab
 ## About the Transition
 
 The ufs-s2s-model was moved from the Vlab gerrit EMC_FV3-MOM6-CICE repository to
-this GitHub repository on Nov X, 2019. The development activities on the Vlab
+this GitHub repository on Nov (), 2019. The development activities on the Vlab
 repository have been suspended since then, and all developers are expected to
 move their work to this GitHub repository. 
 
