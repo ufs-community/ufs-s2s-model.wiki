@@ -15,6 +15,8 @@ Each of the components has its own repository. All the repositories are currentl
 |- ccpp-framework| [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
 |- ccpp-physics| [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
 |MOM6        |              [https://github.com/NOAA-EMC/MOM6-interface](https://github.com/NOAA-EMC/MOM6-interface)|
+|-src/MOM6 | [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
+|-src/mkmf | [https://github.com/NOAA-EMC/mkmf](https://github.com/NOAA-EMC/mkmf)
 |CICE5       |              [https://github.com/NOAA-EMC/CICE5](https://github.com/NOAA-EMC/CICE5.git)|
 |FMS         |              [https://github.com/NOAA-EMC/FMS](https://github.com/NOAA-EMC/FMS)|
 |NEMS        |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS.git)|
