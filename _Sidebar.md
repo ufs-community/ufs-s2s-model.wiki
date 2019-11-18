@@ -2,6 +2,8 @@
 
 **[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
 
+**[[Getting Started|https://github.com/ufs-community/ufs-s2s-model/wiki/Getting-Started]]**
+
 **[[Transitioning from Vlab]]**
 
 * [[About the Transition|Transitioning-from-Vlab#about-the-transition]]
