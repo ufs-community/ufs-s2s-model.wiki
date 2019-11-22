@@ -4,6 +4,8 @@
 
 **[[Getting Started|https://github.com/ufs-community/ufs-s2s-model/wiki/Getting-Started]]**
 
+**[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
+
 **[[Transitioning from Vlab]]**
 
 * [[About the Transition|Transitioning-from-Vlab#about-the-transition]]
