@@ -6,11 +6,6 @@
 
 **[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
 
-**[[Transitioning from Vlab]]**
-
-* [[About the Transition|Transitioning-from-Vlab#about-the-transition]]
-* [[Transitioning Branches from Gerrit to GitHub|Transitioning-from-Vlab#transitioning-branches-from-gerrit-to-github]]
-
 ---
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]<br>
