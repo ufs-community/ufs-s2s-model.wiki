@@ -19,6 +19,8 @@ In your .cshrc, you need to set "limit stacksize unlimited" or in your .bashrc, 
 ## Running test cases
 To run all 4 test cases (or compsets):
 ```
-% ./NEMS/NEMSCompsetRun -f
+% ./NEMS/NEMSCompsetRun -f --project=USER_CPU_ACCOUNT 
+
+where USER_CPU_ACCOUNT is a cpu_account the user belongs to, e.g. marine_cpu
 ```
 Note that this step will also compile the code automatically if the code has not been compiled yet.
