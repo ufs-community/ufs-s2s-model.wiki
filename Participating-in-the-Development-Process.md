@@ -4,9 +4,13 @@ Developer Jane Doe (github username _JaneDoe_) wants to fix a bug in the CICE5 r
 
 1. Following the basic github instructions for [Working with Forks](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks), Jane Doe forks both repositories. 
 
-2. After cloning her fork of the UFS-S2S-model, Jane Doe creates a branch of UFS-S2S which will contain her bugfix branch for the CICE component. 
-
-`git checkout -b bugfix/s2s_with_CICEbugfix`
+2. After cloning her fork of the UFS-S2S-model into a working area _WORK_, Jane Doe creates a branch of UFS-S2S which will contain her bugfix branch for the CICE component. 
+```
+git clone git@github.com:JaneDoe/ufs-s2s-model.git WORK
+cd WORK
+git submodule update --init --recursive
+git checkout -b bugfix/s2s_with_CICEbugfix
+```
 
 3. Jane Doe then needs to pull her fork of CICE5 into her cloned UFS-S2S repository:
 ```
@@ -15,18 +19,19 @@ Developer Jane Doe (github username _JaneDoe_) wants to fix a bug in the CICE5 r
  git fetch JD
  git checkout -b bugfix/CICEbugfix
 ```
-then update the .gitmodules to point to her fork of CICE5 where her bugfix branch will reside:
+then update the ~/WORK/.gitmodules to point to her fork of CICE5 where her bugfix branch resides:
 ```
 [submodule "CICE_SRC"]
         path = CICE_SRC
         url = https://github.com/JaneDoe/CICE5.git
         branch = develop
 ```
-And then sync the submodules:
+And then sync the submodules at the top of the UFS-S2S checkout:
 ```
+cd ~/WORK
 git submodule sync
 ```
-4. At this point, returning to the top of the cloned UFS-S2S repo, git status will reveal that both .gitmodules and CICE_SRC have been modified:
+4. At this point, git status will reveal that both .gitmodules and CICE_SRC have been modified:
 ```
 	modified:   .gitmodules
 	modified:   CICE_SRC (new commits)
@@ -42,4 +47,10 @@ Committing these changes should result in a new branch in Jane Doe's UFS-S2S-mod
 7. When notified of the Pull Request, the code managers for the CICE5 repo will perform the review and commit to the develop branch.
 
 8. Once the develop branch of CICE5 has been updated, the process needs to be repeated at the UFS-S2S-model level (issue creation, PR request, review and commit).
+
+## Additional considerations
+
+Note that each component or UFS repository will most likely have their own tests or procedures that are required. For example, for the NEMS repository, changes must pass the regression tests for all supported apps. Changes to the fv3atm repository for UFS-S2S-model must also pass the regression tests for ufs-weather-model. 
+
+Also, when a developer is proposing an added feature, they will be asked to create a regression test for that feature which "exercises" the new feature. They will also need to demonstrate that, when optioned off, the feature does not change the model baseline.
  
