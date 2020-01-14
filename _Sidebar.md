@@ -7,7 +7,8 @@
 **[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
 
 1. [Debug mode](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#debug-mode)
-2. [Miscellaneous settings](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#miscellaneous)
+2. [Restarting the coupled model (Under Development)](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#restarting-the-coupled-model)
+3. [Miscellaneous settings](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#miscellaneous)
 
 **[[Model Restart Files|https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files]]**
 
