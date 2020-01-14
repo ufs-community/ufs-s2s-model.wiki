@@ -1,33 +1,27 @@
-  1. [Turning on debug in compilation](#turning-on-debug-in-compilation)
-  1. [Turning off ESMF PET logs](#turning-off-esmf-pet-logs)
-  1. [Using ESMF in debug mode](#using-ESMF-in-debug-mode)
- 
-## Turning on debug in compilation
-Use the following settings to turn on debug/traceback options:
+# Debug mode
+To run the UFS-S2S-model in debug mode, you must compile each component in debug mode and use the ESMF debug module.
+  
+### Turning on debug in compilation
+An update will be coming to allow the setting of a single DEBUG=Y flag at the top of the build for the UFS-S2S-model. Until then, each component must be set manually to DEBUG mode. 
 ```
 For NEMS and FV3:
-In conf/configure.fv3.{machine} in the FLAGS section set: 
-DEBUG = Y
+In conf/configure.fv3.{machine} in the FLAGS section set: DEBUG = Y
 
 For CICE:
-In CICE/bld/Macros.Linux.NEMS.$MACHINE_ID update the FFLAGS:
-FFLAGS     := -g -O0 -fp-model precise -convert big_endian -assume byterecl -ftz -traceback   -xHost -I$(NETCDF)/include
+In CICE/bld/Macros.Linux.NEMS.$MACHINE_ID set: DEBUG = Y
 
 For MOM6:
-In MOM6/src/mkmf/templates/{$MACHINE_ID}-intel.mk in the FLAGS section set: 
-DEBUG = Y
+In MOM6/compile.sh, set: 
+    #to build debug mode
+    REPRO=
+    DEBUG=1
+    #otherwise
+    #REPRO=1
+    #DEBUG=
 ```
-## Turning off ESMF PET logs
-In parm/model_configure.IN, ESMF PET logs are turned on automatically. To turn off ESMF PET logs, change
-```
-print_esmf: .true.
-```
-to
-```
-print_esmf: .false.
-```
+Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support, please create an issue and an accompanying PR in the UFS-S2S-model repository so that these can be made available to the wider community.
 
-## Using ESMF in debug mode
+### Using ESMF in debug mode
 
 To do this you need to change the loaded ESMF module. The module file location can be found by looking in the conf/before_components.mk file at the CHOSEN_MODULE variable. For computing system **Hera**, the location is modulefiles/hera.intel/fv3_coupled. To use ESMF in debug mode, change
 ```
@@ -36,4 +30,24 @@ module load esmf/8.0.0
 to
 ```
 module load esmf/8.0.0g
+```
+### Running UFS-S2S-model in debug mode
+
+Some things to keep in mind when running in debug mode:
+1. The default _walltime_ settings will not be long enough. To change the walltime settings in the C384 cold start test for example, add the setting 
+```
+walltime=10800   # seconds
+```
+to the section defining the cold c384 test in fv3mom6cice5.input. On Hera, in debug mode for the C384 case, the cold start requires approximately 1 hour of walltime.
+
+## Miscellaneous
+ 
+### Turning off ESMF PET logs
+In parm/model_configure.IN, ESMF PET logs are turned on automatically. To turn off ESMF PET logs, change
+```
+print_esmf: .true.
+```
+to
+```
+print_esmf: .false.
 ```
