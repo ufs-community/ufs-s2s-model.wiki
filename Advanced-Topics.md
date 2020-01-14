@@ -1,4 +1,4 @@
-# Debug mode
+## Debug mode
 To run the UFS-S2S-model in debug mode, you must compile each component in debug mode and use the ESMF debug module.
   
 ### Turning on debug in compilation
@@ -44,6 +44,9 @@ to the section defining the cold c384 test in fv3mom6cice5.input. On Hera, in de
 
 ## Restarting the coupled model
 
+The list of restart files produced by the UFS-S2S-model can be found [here](https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files)
+
+## Changing the number of PEs for FV3
 
 ## Miscellaneous
  
