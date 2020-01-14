@@ -46,6 +46,6 @@ Note: if you have an environment variable set for a specific scratch directory, 
 ```
 % ./NEMS/NEMSCompsetRun -f --project=USER_CPU_ACCOUNT --temp-dir=$S1/test_name 
 ```
-where $S1 for example would point to the users' stmp1 space and test_name is any name chosen by the user. The directory _test_name_ will be created if it does not exist. 
+where $S1 for example would point to the users' stmp1 space and _test_name_ is any name chosen by the user. The directory _test_name_ will be created if it does not exist. 
 
 
