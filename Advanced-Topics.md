@@ -48,6 +48,27 @@ The list of restart files produced by the UFS-S2S-model can be found [here](http
 
 ## Changing the number of PEs for FV3
 
+The following variables all need to be changed:
+
+In input.nml: _layout_ and _ntiles_
+
+In model_configure: _TASKS_, _quilting_, _write_groups_, and _write_tasks_per_group_
+
+The definitions of variables and file where they are located:
+```
+TASKS = total number of all tasks for all components (model_configure)
+layout = INPES, JNPES is the layout of pets on each task in the x & y directions (input.nml)
+ntiles is the number of tiles, typically 6 (input.nml)
+quilting true/false variable to use writer cores for FV3GFS (model_configure)
+write_groups is the number of write groups for FV3GFS (model_configure)
+write_tasks_per_group is the number of tasks per FV3GFS write group (model_configure)
+```
+The number of FV3 tasks is then given by:
+```
+(INPES x JNPES x 6) + (write_groups x write_tasks_per_group)
+```
+The PET layout for each component then needs to be adjusted consistent with the _TASKS_. The default values are set in compsets/MACHINEID.input (e.g. default_cpl in compsets/hera.input). If the number of PEs for FV3 is changed, non-default values consistent with the total number of tasks will need to be added to the appropriate compset test. Copy the values from default_cpl and insert into the compset, changing values where needed to be consistent with the number of FV3 tasks.
+
 ## Miscellaneous
  
 ### Turning off ESMF PET logs
