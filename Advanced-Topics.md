@@ -19,7 +19,7 @@ In MOM6/compile.sh, set:
     #REPRO=1
     #DEBUG=
 ```
-Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support, please create an issue and an accompanying PR in the UFS-S2S-model repository so that these can be made available to the wider community.
+Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support added, please create an issue and an accompanying PR in the UFS-S2S-model repository so that these can be made available to the wider community.
 
 ### Using ESMF in debug mode
 
