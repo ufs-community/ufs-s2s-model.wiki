@@ -4,6 +4,8 @@
 
 **[[Getting Started|https://github.com/ufs-community/ufs-s2s-model/wiki/Getting-Started]]**
 
+**[[Participating in the Development Process |https://github.com/ufs-community/ufs-s2s-model/wiki/Participating-in-the-Development-Process]]**
+
 **[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
 
 1. [Debug mode](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#debug-mode)
