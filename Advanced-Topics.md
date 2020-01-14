@@ -42,6 +42,9 @@ to the section defining the cold c384 test in fv3mom6cice5.input. On Hera, in de
 
 2. The regression tests will fail since they have been generated with the model compiled in non-debug mode. 
 
+## Restarting the coupled model
+
+
 ## Miscellaneous
  
 ### Turning off ESMF PET logs
