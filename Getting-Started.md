@@ -30,6 +30,7 @@ make app=coupledFV3_MOM6_CICE
 This will echo the available options.
 
 Check the Advanced Topics for information about how build and run the model in [Debug mode.](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics)
+
 ## Running test cases
 To run all 4 test cases (or compsets):
 ```
