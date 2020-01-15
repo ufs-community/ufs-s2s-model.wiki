@@ -43,6 +43,7 @@ to the section defining the cold c384 test in fv3mom6cice5.input. On Hera, in de
 2. The regression tests will fail since they have been generated with the model compiled in non-debug mode. 
 
 ## Restarting the coupled model
+This section is under construction.
 
 The list of restart files produced by the UFS-S2S-model can be found [here](https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files)
 
