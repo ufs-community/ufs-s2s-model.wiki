@@ -16,6 +16,7 @@
 
 **[[FAQs|https://github.com/ufs-community/ufs-s2s-model/wiki/Frequently-Asked-Questions]]**
 
+**[[Transitioning from VLab|https://github.com/ufs-community/ufs-s2s-model/wiki/Transitioning-from-Vlab]]**
 ---
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]<br>
