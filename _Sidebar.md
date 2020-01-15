@@ -14,7 +14,7 @@
 
 **[[Model Restart Files|https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files]]**
 
-**[[FAQs|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#miscellaneous]]**
+**[[FAQs|https://github.com/ufs-community/ufs-s2s-model/wiki/Frequently-Asked-Questions]]**
 
 ---
 **Wiki Links**
