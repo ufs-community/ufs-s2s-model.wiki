@@ -69,22 +69,3 @@ The number of FV3 tasks is then given by:
 (INPES x JNPES x 6) + (write_groups x write_tasks_per_group)
 ```
 The PET layout for each component then needs to be adjusted consistent with the _TASKS_. The default values are set in compsets/MACHINEID.input (e.g. default_cpl in compsets/hera.input). If the number of PEs for FV3 is changed, non-default values consistent with the total number of tasks will need to be added to the appropriate compset test. Copy the values from default_cpl and insert into the compset, changing values where needed to be consistent with the number of FV3 tasks.
-
-## Miscellaneous
- 
-### Turning off ESMF PET logs
-In parm/model_configure.IN, ESMF PET logs are turned on automatically. To turn off ESMF PET logs, change
-```
-print_esmf: .true.
-```
-to
-```
-print_esmf: .false.
-```
-### Creating instantaneous CICE5 history files
-
-By default, the CICE5 history files are 6 hourly means. For comparison to FV3 output, it is often helpful to have CICE5 history files as instantaneous 6 hour snapshots. To turn off averaging in the CICE5 output, set
-```
- CICE_HIST_AVG='.false.'
-```
-in the appropriate compset test.
