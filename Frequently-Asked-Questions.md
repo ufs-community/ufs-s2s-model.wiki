@@ -1,4 +1,3 @@
-## Frequently Asked Questions
  
 ### Turning off ESMF PET logs
 In parm/model_configure.IN, ESMF PET logs are turned on automatically. To turn off ESMF PET logs, change
