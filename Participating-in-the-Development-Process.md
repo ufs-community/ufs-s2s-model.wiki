@@ -20,7 +20,7 @@ git submodule update --init --recursive
 git checkout -b bugfix/s2s_with_CICEbugfix
 ```
 
-3. Jane then needs to pull her fork of CICE5 into her cloned UFS-S2S repository:
+3. Jane then needs to pull her fork of CICE5 into her cloned ufs-s2s repository:
 ```
  cd CICE_SRC
  git remote add JD https://github.com/JaneSmith/CICE5.git
@@ -34,7 +34,7 @@ then update the ~/WORK/.gitmodules to point to her fork of CICE5 where her bugfi
         url = https://github.com/JaneSmith/CICE5.git
         branch = develop
 ```
-And then sync the submodules at the top of the UFS-S2S checkout:
+And then sync the submodules at the top of the ufs-s2s checkout:
 ```
 cd ~/WORK
 git submodule sync
@@ -44,7 +44,7 @@ git submodule sync
 	modified:   .gitmodules
 	modified:   CICE_SRC (new commits)
 ```
-Committing these changes should result in a new branch in Jane Smith's UFS-S2S-model fork which points to her bugfix branch of CICE in her CICE fork. Note: At this point, it is often a good idea to double-check the hashes and even do a test checkout to ensure that the bugfix/s2s_with_CICEbugfix clones correctly.
+Committing these changes should result in a new branch in Jane Smith's ufs-s2s-model fork which points to her bugfix branch of CICE in her CICE fork. Note: At this point, it is often a good idea to double-check the hashes and even do a test checkout to ensure that the bugfix/s2s_with_CICEbugfix clones correctly.
 
 5. Testing the bugfix (under construction)
 
@@ -52,11 +52,11 @@ Committing these changes should result in a new branch in Jane Smith's UFS-S2S-m
 
 7. When notified of the Pull Request, the code managers for the CICE5 repo will perform the review and commit to the develop branch.
 
-8. Once the develop branch of CICE5 has been updated, Jane will need to repeat the procss at the UFS-S2S-model level (issue creation, PR request, review and commit).
+8. Once the develop branch of CICE5 has been updated, Jane will need to repeat the procss at the ufs-s2s-model level (issue creation, PR request, review and commit).
 
 ## Additional considerations
 
-Note that each component or UFS repository will most likely have their own tests or procedures that are required. For example, for the NEMS repository, changes must pass the regression tests for all supported apps. Changes to the fv3atm repository for UFS-S2S-model must also pass the regression tests for ufs-weather-model. 
+Note that each component or UFS repository will most likely have their own tests or procedures that are required. For example, for the NEMS repository, changes must pass the regression tests for all supported apps. Changes to the fv3atm repository for ufs-s2s-model must also pass the regression tests for ufs-weather-model. 
 
 Also, when a developer is proposing an added feature, they will be asked to create a regression test for that feature which "exercises" the new feature. They will also need to demonstrate that, when optioned off, the feature does not change the model baseline.
  
