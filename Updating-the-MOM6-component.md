@@ -7,7 +7,7 @@ The following steps will show how Jane can create a branch of the MOM6-interface
 
 1. Jane first makes sure her fork of MOM6-interface is up-to-date with the NOAA-EMC repository. Then she checks out her MOM6-interface into a _WORK_ area and creates a branch which will contain her update to the MOM6 repo.
 ```
-git clone git@github.com:JaneDoe/MOM6-interface.git WORK
+git clone git@github.com:JaneSmith/MOM6-interface.git WORK
 git submodule update --init --recursive
 git checkout -b feature/mom6_interface_with_updatedMOM6
 ```
@@ -15,7 +15,7 @@ git checkout -b feature/mom6_interface_with_updatedMOM6
 2. Jane then adds her branch of her MOM6 repository, fetches it, and points to her update branch.
 ```
 cd src/MOM6
-git remote add JD git@github.com:JaneDoe/MOM6.git
+git remote add JD git@github.com:JaneSmith/MOM6.git
 git fetch JD
 git checkout feature/updatedMOM6
 ```
@@ -28,7 +28,7 @@ git submodule sync
 ```
 [submodule "src/MOM6"]
         path = src/MOM6
-        url = https://github.com/JaneDoe/MOM6
+        url = https://github.com/JaneSmith/MOM6
 [submodule "src/mkmf"]
         path = src/mkmf
         url = https://github.com/NOAA-EMC/mkmf
@@ -45,7 +45,7 @@ git push --set-upstream origin feature/mom6_interface_with_updatedMOM6
 
 1. After cloning her fork of the ufs-s2s-model into a working area _WORK_, Jane creates a branch of ufs-s2s-model which will contain her branch for the MOM6-interface containing her MOM6 feature branch. 
 ```
-git clone git@github.com:JaneDoe/ufs-s2s-model.git WORK
+git clone git@github.com:JaneSmith/ufs-s2s-model.git WORK
 cd WORK
 git submodule update --init --recursive
 git checkout -b feature/s2s_with_updatedMOM6
@@ -56,7 +56,7 @@ git checkout -b feature/s2s_with_updatedMOM6
 ```
 [submodule "MOM6"]
         path = MOM6
-        url = https://github.com/JaneDoe/MOM6-interface
+        url = https://github.com/JaneSmith/MOM6-interface
 ```
 
 ```
@@ -68,8 +68,8 @@ git submodule sync
 ```
 cd MOM6
 git remote -v
-origin	https://github.com/JaneDoe/MOM6-interface (fetch)
-origin	https://github.com/JaneDoe/MOM6-interface (push)
+origin	https://github.com/JaneSmith/MOM6-interface (fetch)
+origin	https://github.com/JaneSmith/MOM6-interface (push)
 ```
 
 and _git fetch_ will bring in Jane's MOM6-interface branches and allow her to check out feature/mom6_interface_with_updatedMOM6 which contains her MOM6 fork with the feature/updated MOM6 branch:
