@@ -24,7 +24,8 @@ git checkout feature/updatedMOM6
 ```
 cd ../../
 git submodule sync
-
+```
+```
 [submodule "src/MOM6"]
         path = src/MOM6
         url = https://github.com/JaneDoe/MOM6
@@ -42,7 +43,7 @@ git push --set-upstream origin feature/mom6_interface_with_updatedMOM6
 
 ## Updating ufs-s2s-model to use a new MOM6-interface branch
 
-1. After cloning her fork of the ufs-s2s-model into a working area _WORK_, Jane creates a branch of ufs-s2s-model which will contain her branch for the MOM6-interface containing her updated MOM6 branch. 
+1. After cloning her fork of the ufs-s2s-model into a working area _WORK_, Jane creates a branch of ufs-s2s-model which will contain her branch for the MOM6-interface containing her MOM6 feature branch. 
 ```
 git clone git@github.com:JaneDoe/ufs-s2s-model.git WORK
 cd WORK
