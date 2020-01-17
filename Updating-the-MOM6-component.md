@@ -15,8 +15,8 @@ git checkout -b feature/mom6_interface_with_updatedMOM6
 2. Jane then adds her branch of her MOM6 repository, fetches it, and points to her update branch.
 ```
 cd src/MOM6
-git remote add JD git@github.com:JaneSmith/MOM6.git
-git fetch JD
+git remote add JS git@github.com:JaneSmith/MOM6.git
+git fetch JS
 git checkout feature/updatedMOM6
 ```
 
