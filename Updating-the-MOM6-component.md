@@ -79,7 +79,7 @@ git fetch
 git checkout feature/mom6_interface_with_updatedMOM6
 ```
 
-4. _git status_ at the top of the _WORK_ will show that both .gitmodules and src/MOM6 have new commits. Jane can now add and commit her feature/s2s_with_updatedMOM6 to her ufs-s2s-fork
+4. _git status_ at the top of _WORK_ will show that both .gitmodules and src/MOM6 have new commits. Jane can now add and commit her feature/s2s_with_updatedMOM6 to her ufs-s2s-fork
 
 ```
 git add MOM6
