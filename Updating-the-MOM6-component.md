@@ -72,7 +72,7 @@ origin	https://github.com/JaneDoe/MOM6-interface (fetch)
 origin	https://github.com/JaneDoe/MOM6-interface (push)
 ```
 
-and git fetch will bring in Jane's MOM6-interface branches and allow her to check out feature/mom6_interface_with_updatedMOM6 which contains her MOM6 fork with the feature/updated MOM6 branch:
+and _git fetch_ will bring in Jane's MOM6-interface branches and allow her to check out feature/mom6_interface_with_updatedMOM6 which contains her MOM6 fork with the feature/updated MOM6 branch:
 
 ```
 git fetch
