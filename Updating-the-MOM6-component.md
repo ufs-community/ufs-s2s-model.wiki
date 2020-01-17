@@ -5,7 +5,7 @@ The following steps will show how Jane can create a branch of the MOM6-interface
 
 ## Creating a MOM6-interface branch
 
-1. Jane first makes sure her fork of MOM6-interface is up-to-date with the NOAA-EMC repository. Then she checks out her MOM6-interface into a _WORK_ area and creates a branch which will contain her update to the MOM6 repo.
+1. Jane first makes sure her fork of MOM6-interface is up-to-date with the NOAA-EMC repository. Then she checks out her MOM6-interface into a _WORK_ area and creates a branch which will contain her feature in the MOM6 repo.
 ```
 git clone git@github.com:JaneSmith/MOM6-interface.git WORK
 git submodule update --init --recursive
