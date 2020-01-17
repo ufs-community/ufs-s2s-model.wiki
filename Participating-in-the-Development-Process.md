@@ -8,7 +8,7 @@ Within the ufs-s2s-model, only a single develop branch is currently maintained. 
 
 Developer Jane Smith (github username _JaneSmith_) has been working with the ufs-s2s-model and finds bug in source code of the CICE5 repository. 
 
-1. Jane should create an issue on the ufs-s2s-model repo and the cice5 repo itself to notify the code managers that she has identified a bug, including a brief description of the bug and (if known) a possible way to fix it. Creating an issue alerts the code managers to possible incoming commits and helps them plan their commit schedule. It also alerts other users of ufs-s2s-model of the bug and allows them to also work on fixing it.
+1. Jane should create an issue on the ufs-s2s-model repo and the cice5 repo itself to notify the code managers that she has identified a bug, including a brief description of the bug and (if known) a way to fix it. Creating an issue alerts the code managers to possible incoming commits and helps them plan their commit schedule. It also alerts other users of ufs-s2s-model of the bug and allows them to also work on fixing it.
 
 2. If she has not already done so, Jane will need to create a personal fork of both CICE5 and ufs-s2s-model. 
 
@@ -52,7 +52,7 @@ Committing these changes should result in a new branch in Jane Smith's ufs-s2s-m
 
 7. When notified of the Pull Request, the code managers for the CICE5 repo will perform the review and commit to the develop branch.
 
-8. Once the develop branch of CICE5 has been updated, Jane will need to repeat the procss at the ufs-s2s-model level (issue creation, PR request, review and commit).
+8. Once the develop branch of CICE5 has been updated, Jane will need to repeat the process at the ufs-s2s-model level (issue creation, PR request, review and commit).
 
 ## Additional considerations
 
