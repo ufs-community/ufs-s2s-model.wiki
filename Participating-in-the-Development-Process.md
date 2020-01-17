@@ -46,7 +46,7 @@ git submodule sync
 ```
 Committing these changes should result in a new branch in Jane Doe's UFS-S2S-model fork which points to her bugfix branch of CICE in her CICE fork. Note: At this point, it is often a good idea to double-check the hashes and even do a test checkout to ensure that the bugfix/s2s_with_CICEbugfix clones correctly.
 
-5. Testing the bugfix (under development)
+5. Testing the bugfix (under construction)
 
 6. When all required testing is complete, Jane issues a pull request from her CICE5 fork to the NOAA-EMC repository for her branch bugfix/CICEbugfix. When the Pull Request is made, it should reference the issue created at step 1. This can be done automatically by entering the # symbol and waiting for the associated issues to populate the pop up. 
 
