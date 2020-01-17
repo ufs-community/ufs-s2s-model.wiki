@@ -2,13 +2,17 @@ This page is Under Construction
 
 ***
 
-In order to make changes to either the UFS-S2S-model repository or one of the component repositories, a developer will need to have a fork and a branch from which to create a pull request. The process will be outlined for the simplest scenario, a change to a single component repository, to help illustrate the steps involved. 
+Within the ufs-s2s-model, only a single develop branch is currently maintained. Therefore, in order to make changes to either the ufs-s2s-model repository or one of the component repositories, a developer will need to have a fork and a branch from which to create a pull request. The basic process of working with fork is explained [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks) and is the same whether you are forking the ufs-s2s-model or forking a component repository.
 
-Developer Jane Doe (github username _JaneDoe_) wants to fix a bug in the CICE5 repository which is used within the UFS-S2S-model. To accomplish this, she needs a fork of both CICE5 and the UFS-S2S-model. 
+## A pull request relating to a single component repository 
 
-1. Following the basic github instructions for [Working with Forks](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks), Jane Doe forks both repositories. 
+Developer Jane Doe (github username _JaneDoe_) has been working with the ufs-s2s-model and finds bug in source code of the CICE5 repository. 
 
-2. After cloning her fork of the UFS-S2S-model into a working area _WORK_, Jane Doe creates a branch of UFS-S2S which will contain her bugfix branch for the CICE component. 
+1. Jane should create an issue on the ufs-s2s-model repo and the cice5 repo itself to notify the code managers that she has identified a bug, including a brief description of the bug and (if known) a possible way to fix it. Creating an issue alerts the code managers to possible incoming commits and helps them plan their commit schedule. It also alerts other users of ufs-s2s-model of the bug and allows them to also work on fixing it.
+
+2. If she has not already done so, Jane will need to create a personal fork of both CICE5 and ufs-s2s-model. 
+
+2. After cloning her fork of the ufs-s2s-model into a working area _WORK_, Jane creates a branch of ufs-s2s-model which will contain her bugfix branch for the CICE component. 
 ```
 git clone git@github.com:JaneDoe/ufs-s2s-model.git WORK
 cd WORK
@@ -42,15 +46,13 @@ git submodule sync
 ```
 Committing these changes should result in a new branch in Jane Doe's UFS-S2S-model fork which points to her bugfix branch of CICE in her CICE fork. Note: At this point, it is often a good idea to double-check the hashes and even do a test checkout to ensure that the bugfix/s2s_with_CICEbugfix clones correctly.
 
-5. Jane Doe must then test and ensure that the CICE5 branch bugfix/CICEbugfix is working as intended within the UFS-S2S-model (ie, bugfix/s2s_with_CICEbugfix), run the regression tests and commit the logs showing that the tests either pass or fail. In the case of a bugfix, the tests will most likely fail.  
+5. Testing the bugfix (under development)
 
-6. Once testing is completed, Jane Doe needs to create an issue on the CICE5 repository which explains the bug and how the bugfix was made. 
-
-7. Jane Doe then issues a pull request from her CICE5 fork to the NOAA-EMC repository for her branch bugfix/CICEbugfix. When the Pull Request is made, it should reference the issue created at step 6. This can be done automatically by entering the # symbol and waiting for the associated issues to populate the pop up. In the text, _JaneDoe_ should briefly describe the code changes made and whether the changes change any baseline result.
+6. When all required testing is complete, Jane issues a pull request from her CICE5 fork to the NOAA-EMC repository for her branch bugfix/CICEbugfix. When the Pull Request is made, it should reference the issue created at step 1. This can be done automatically by entering the # symbol and waiting for the associated issues to populate the pop up. 
 
 7. When notified of the Pull Request, the code managers for the CICE5 repo will perform the review and commit to the develop branch.
 
-8. Once the develop branch of CICE5 has been updated, the process needs to be repeated at the UFS-S2S-model level (issue creation, PR request, review and commit).
+8. Once the develop branch of CICE5 has been updated, Jane will need to repeat the procss at the UFS-S2S-model level (issue creation, PR request, review and commit).
 
 ## Additional considerations
 
