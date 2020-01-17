@@ -2,7 +2,7 @@ This page is Under Construction
 
 ***
 
-Within the ufs-s2s-model, only a single develop branch is currently maintained. Therefore, in order to make changes to either the ufs-s2s-model repository or one of the component repositories, a developer will need to have a fork and a branch from which to create a pull request. The basic process of creating and maintaining fork is explained [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks) and is the same whether you are forking the ufs-s2s-model or forking a component repository.
+Within the ufs-s2s-model, only a single develop branch is currently maintained. Therefore, in order to make changes to either the ufs-s2s-model repository or one of the component repositories, a developer will need to have a fork and a branch from which to create a pull request. The basic process of creating and maintaining a fork is explained [here](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks) and is the same whether you are forking the ufs-s2s-model or forking a component repository.
 
 ## A pull request relating to a single component repository 
 
