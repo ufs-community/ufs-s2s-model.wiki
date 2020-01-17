@@ -6,7 +6,7 @@ Within the ufs-s2s-model, only a single develop branch is currently maintained. 
 
 ## A pull request relating to a single component repository 
 
-Developer Jane Doe (github username _JaneDoe_) has been working with the ufs-s2s-model and finds bug in source code of the CICE5 repository. 
+Developer Jane Smith (github username _JaneSmith_) has been working with the ufs-s2s-model and finds bug in source code of the CICE5 repository. 
 
 1. Jane should create an issue on the ufs-s2s-model repo and the cice5 repo itself to notify the code managers that she has identified a bug, including a brief description of the bug and (if known) a possible way to fix it. Creating an issue alerts the code managers to possible incoming commits and helps them plan their commit schedule. It also alerts other users of ufs-s2s-model of the bug and allows them to also work on fixing it.
 
@@ -14,16 +14,16 @@ Developer Jane Doe (github username _JaneDoe_) has been working with the ufs-s2s
 
 2. After cloning her fork of the ufs-s2s-model into a working area _WORK_, Jane creates a branch of ufs-s2s-model which will contain her bugfix branch for the CICE component. 
 ```
-git clone git@github.com:JaneDoe/ufs-s2s-model.git WORK
+git clone git@github.com:JaneSmith/ufs-s2s-model.git WORK
 cd WORK
 git submodule update --init --recursive
 git checkout -b bugfix/s2s_with_CICEbugfix
 ```
 
-3. Jane Doe then needs to pull her fork of CICE5 into her cloned UFS-S2S repository:
+3. Jane then needs to pull her fork of CICE5 into her cloned UFS-S2S repository:
 ```
  cd CICE_SRC
- git remote add JD https://github.com/JaneDoe/CICE5.git
+ git remote add JD https://github.com/JaneSmith/CICE5.git
  git fetch JD
  git checkout -b bugfix/CICEbugfix
 ```
@@ -31,7 +31,7 @@ then update the ~/WORK/.gitmodules to point to her fork of CICE5 where her bugfi
 ```
 [submodule "CICE_SRC"]
         path = CICE_SRC
-        url = https://github.com/JaneDoe/CICE5.git
+        url = https://github.com/JaneSmith/CICE5.git
         branch = develop
 ```
 And then sync the submodules at the top of the UFS-S2S checkout:
@@ -44,7 +44,7 @@ git submodule sync
 	modified:   .gitmodules
 	modified:   CICE_SRC (new commits)
 ```
-Committing these changes should result in a new branch in Jane Doe's UFS-S2S-model fork which points to her bugfix branch of CICE in her CICE fork. Note: At this point, it is often a good idea to double-check the hashes and even do a test checkout to ensure that the bugfix/s2s_with_CICEbugfix clones correctly.
+Committing these changes should result in a new branch in Jane Smith's UFS-S2S-model fork which points to her bugfix branch of CICE in her CICE fork. Note: At this point, it is often a good idea to double-check the hashes and even do a test checkout to ensure that the bugfix/s2s_with_CICEbugfix clones correctly.
 
 5. Testing the bugfix (under construction)
 
