@@ -9,15 +9,15 @@ The following steps will show how Jane can create a branch of the MOM6-interface
 ```
 git clone git@github.com:JaneSmith/MOM6-interface.git WORK
 git submodule update --init --recursive
-git checkout -b feature/mom6_interface_with_updatedMOM6
+git checkout -b feature/mom6_interface_with_MOM6feature
 ```
 
-2. Jane then adds her branch of her MOM6 repository, fetches it, and points to her update branch.
+2. Jane then adds her branch of her MOM6 repository, fetches it, and points to her feature branch.
 ```
 cd src/MOM6
 git remote add JS git@github.com:JaneSmith/MOM6.git
 git fetch JS
-git checkout feature/updatedMOM6
+git checkout feature/MOM6feature
 ```
 
 3. Jane now needs to return to the top of _WORK_ directory, sync the submodules for the new MOM6 branch within the MOM6-interface and edit the .gitmodules to point to her fork of MOM6:
@@ -34,11 +34,11 @@ git submodule sync
         url = https://github.com/NOAA-EMC/mkmf
 ```
 
-5. A git status will now show that both .gitmodules and src/MOM6 have changed. Committing the result should result in the feature/mom6_interface_with_updatedMOM6 branch in Jane's MOM6-interface fork. It will be pointing to her feature/updatedMOM6 branch in the MOM6 submodule.
+5. A git status will now show that both .gitmodules and src/MOM6 have changed. Committing the result should result in the feature/mom6_interface_with_MOM6feature branch in Jane's MOM6-interface fork. It will be pointing to her feature/MOM6feature branch in the MOM6 submodule.
 ```
 git add src/MOM6
 git add .gitmodules
-git push --set-upstream origin feature/mom6_interface_with_updatedMOM6
+git push --set-upstream origin feature/mom6_interface_with_MOM6feature
 ```
 
 ## Updating ufs-s2s-model to use a new MOM6-interface branch
@@ -48,7 +48,7 @@ git push --set-upstream origin feature/mom6_interface_with_updatedMOM6
 git clone git@github.com:JaneSmith/ufs-s2s-model.git WORK
 cd WORK
 git submodule update --init --recursive
-git checkout -b feature/s2s_with_updatedMOM6
+git checkout -b feature/s2s_with_MOM6feature
 ```
 
 2. Jane edits the .gitmodules to point to her MOM6-interface fork and then syncs the submodules:
@@ -72,14 +72,14 @@ origin	https://github.com/JaneSmith/MOM6-interface (fetch)
 origin	https://github.com/JaneSmith/MOM6-interface (push)
 ```
 
-and _git fetch_ will bring in Jane's MOM6-interface branches and allow her to check out feature/mom6_interface_with_updatedMOM6 which contains her MOM6 fork with the feature/updated MOM6 branch:
+and _git fetch_ will bring in Jane's MOM6-interface branches and allow her to check out feature/mom6_interface_with_MOM6feature which contains her MOM6 fork with the feature/MOM6feature branch:
 
 ```
 git fetch
-git checkout feature/mom6_interface_with_updatedMOM6
+git checkout feature/mom6_interface_with_MOM6feature
 ```
 
-4. _git status_ at the top of _WORK_ will show that both .gitmodules and src/MOM6 have new commits. Jane can now add and commit her feature/s2s_with_updatedMOM6 to her ufs-s2s-fork
+4. _git status_ at the top of _WORK_ will show that both .gitmodules and src/MOM6 have new commits. Jane can now add and commit her feature/s2s_with_MOM6feature to her ufs-s2s-fork
 
 ```
 git add MOM6
@@ -88,9 +88,9 @@ git commit
 ```
 
 ```
-git push --set-upstream origin feature/s2s_with_updatedMOM6
+git push --set-upstream origin feature/s2s_with_MOM6feature
 ```
 
-Jane's ufs-s2s-model fork should now contain a branch feature/s2s_with_updatedMOM6 which points to her updated MOM6 branch in her MOM6-interface fork. 
+Jane's ufs-s2s-model fork should now contain a branch feature/s2s_with_MOM6feature which points to her MOM6feature branch in her MOM6-interface fork. 
 
-Jane then double checks her work by doing a test checkout of her ufs-s2s repository to confirm that the MOM6 hash corresponds to the hash of her feature/updatedMOM6 branch in her MOM6 fork.
+Jane then double checks her work by doing a test checkout of her ufs-s2s repository to confirm that the MOM6 hash corresponds to the hash of her feature/MOM6feature branch in her MOM6 fork.
