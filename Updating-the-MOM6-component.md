@@ -12,7 +12,7 @@ git submodule update --init --recursive
 git checkout -b feature/mom6_interface_with_MOM6feature
 ```
 
-2. Jane then adds her branch of her MOM6 repository, fetches it, and points to her feature branch.
+2. Jane then adds her fork of the MOM6 repository, fetches it, and points to her feature branch.
 ```
 cd src/MOM6
 git remote add JS git@github.com:JaneSmith/MOM6.git
@@ -20,7 +20,7 @@ git fetch JS
 git checkout feature/MOM6feature
 ```
 
-3. Jane now needs to return to the top of _WORK_ directory, sync the submodules for the new MOM6 branch within the MOM6-interface and edit the .gitmodules to point to her fork of MOM6:
+3. Jane now needs to return to the top of _WORK_ directory, sync the submodules for the new MOM6 fork within the MOM6-interface and edit the .gitmodules:
 ```
 cd ../../
 git submodule sync
