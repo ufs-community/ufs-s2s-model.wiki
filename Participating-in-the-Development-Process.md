@@ -23,8 +23,8 @@ git checkout -b bugfix/s2s_with_CICEbugfix
 3. Jane then needs to pull her fork of CICE5 into her cloned ufs-s2s repository:
 ```
  cd CICE_SRC
- git remote add JD https://github.com/JaneSmith/CICE5.git
- git fetch JD
+ git remote add JS https://github.com/JaneSmith/CICE5.git
+ git fetch JS
  git checkout -b bugfix/CICEbugfix
 ```
 then update the ~/WORK/.gitmodules to point to her fork of CICE5 where her bugfix branch resides:
