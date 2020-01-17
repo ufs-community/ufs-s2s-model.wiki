@@ -11,6 +11,7 @@
 1. [Debug mode](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#debug-mode)
 2. [Restarting the coupled model (Under Construction)](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#restarting-the-coupled-model)
 3. [Changing the number of PEs for FV3](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics/_edit#changing-the-number-of-pes-for-fv3)
+4. [Updating the MOM6-interface](https://github.com/ufs-community/ufs-s2s-model/wiki/Updating-the-MOM6-component)
 
 **[[Model Restart Files|https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files]]**
 
