@@ -32,10 +32,10 @@ For MOM6:
 In MOM6/src/mkmf/templates/{machine}.mk
 
 ```
-Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support added, please create an issue and an accompanying PR in the UFS-S2S-model repository so that these can be made available to the wider community.
+Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support added, please create an issue and an accompanying PR in the ufs-s2s-model repository so that these can be made available to the wider community.
 
 
-### Running UFS-S2S-model in debug mode
+### Running ufs-s2s-model in debug mode
 
 Some things to keep in mind when running in debug mode:
 1. The default _walltime_ settings will not be long enough. To change the walltime settings in the C384 cold start test for example, add the setting 
