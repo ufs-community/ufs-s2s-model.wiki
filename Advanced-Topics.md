@@ -1,29 +1,8 @@
 ## Debug mode
-To run the UFS-S2S-model in debug mode, you must compile each component in debug mode and use the ESMF debug module.
-  
-### Turning on debug in compilation
-An update will be coming to allow the setting of a single DEBUG=Y flag at the top of the build for the UFS-S2S-model. Until then, each component must be set manually to DEBUG mode. 
-```
-For NEMS and FV3:
-In conf/configure.fv3.{machine} in the FLAGS section set: DEBUG = Y
 
-For CICE:
-In CICE/bld/Macros.Linux.NEMS.$MACHINE_ID set: DEBUG = Y
+#### Use ESMF in debug mode
 
-For MOM6:
-In MOM6/compile.sh, set: 
-    #to build debug mode
-    REPRO=
-    DEBUG=1
-    #otherwise
-    #REPRO=1
-    #DEBUG=
-```
-Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support added, please create an issue and an accompanying PR in the UFS-S2S-model repository so that these can be made available to the wider community.
-
-### Using ESMF in debug mode
-
-To do this you need to change the loaded ESMF module. The module file location can be found by looking in the conf/before_components.mk file at the CHOSEN_MODULE variable. For computing system **Hera**, the location is modulefiles/hera.intel/fv3_coupled. To use ESMF in debug mode, change
+The correct module file must be loaded. The module file location can be found by looking in the conf/before_components.mk file at the CHOSEN_MODULE variable. For computing system **Hera**, the location is modulefiles/hera.intel/fv3_coupled. To use ESMF in debug mode, change
 ```
 module load esmf/8.0.0
 ```
@@ -31,6 +10,31 @@ to
 ```
 module load esmf/8.0.0g
 ```
+
+#### Compiling in debug mode
+
+The ufs-s2s-model can be built in debug mode using make
+```
+cd NEMS
+make app=coupledFV3_MOM6_CICE_debug build
+```
+
+This will pass the DEBUG=Y flag down to the component repositories and will trigger the use of the FFLAGS_DEBUG setting in the appropriate file. These files are:
+ 
+```
+For NEMS and FV3:
+In conf/configure.fv3_coupled.{machine}
+
+For CICE:
+In CICE/bld/Macros.Linux.NEMS.{machine}
+
+For MOM6:
+In MOM6/src/mkmf/templates/{machine}.mk
+
+```
+Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support added, please create an issue and an accompanying PR in the UFS-S2S-model repository so that these can be made available to the wider community.
+
+
 ### Running UFS-S2S-model in debug mode
 
 Some things to keep in mind when running in debug mode:
