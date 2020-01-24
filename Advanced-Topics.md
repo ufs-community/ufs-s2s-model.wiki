@@ -73,3 +73,19 @@ The number of FV3 tasks is then given by:
 (INPES x JNPES x 6) + (write_groups x write_tasks_per_group)
 ```
 The PET layout for each component then needs to be adjusted consistent with the _TASKS_. The default values are set in compsets/MACHINEID.input (e.g. default_cpl in compsets/hera.input). If the number of PEs for FV3 is changed, non-default values consistent with the total number of tasks will need to be added to the appropriate compset test. Copy the values from default_cpl and insert into the compset, changing values where needed to be consistent with the number of FV3 tasks.
+
+
+## Profiling Timing Across Components 
+
+To print out text summary of output timings, use the following two environment variables to turn on the profile summary output:
+
+<pre>
+export ESMF_RUNTIME_PROFILE=ON
+export ESMF_RUNTIME_PROFILE_OUTPUT=SUMMARY
+</pre>
+
+This will print out a file ESMF_Profile.summary which is a text file that will give you timing information.  See the [ESMF Reference Manual ](http://www.earthsystemmodeling.org/esmf_releases/last_built/ESMF_refdoc/node6.html#SECTION060132200000000000000) for more details. 
+
+For ufs-s2s-model and NEMSCompsetRun the environment variables should be added (or uncommented) in the fv3cpld_prep section of [compsets/fv3mom6cice5.input](https://github.com/ufs-community/ufs-s2s-model/blob/develop/compsets/fv3mom6cice5.input#L35). Then in the run directory <path>/rtgen.*/tmp/<test directory>/ there will be a file ESMF_Profile.summary which can be used to check run times of different components for load balancing.
+
+Note, your job must complete for the summary table to be written so make sure to adjust the wall clock or runtime. 
