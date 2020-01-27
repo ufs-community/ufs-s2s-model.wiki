@@ -1,5 +1,7 @@
 ## Debug mode
 
+When troubleshooting MPI applications when using Intel MPI, the debug versions of the Intel MPI library should be used. Adding _-link_mpi=dbg_ (or _-link_mpi=dbg_mt_ for multi-threaded applications) to FFLAGS_DEBUG allows the wrappers use the debug versions of the MPI library.
+
 #### Use ESMF in debug mode
 
 The correct module file must be loaded. The module file location can be found by looking in the conf/before_components.mk file at the CHOSEN_MODULE variable. For computing system **Hera**, the location is modulefiles/hera.intel/fv3_coupled. To use ESMF in debug mode, change
@@ -32,6 +34,9 @@ For MOM6:
 In MOM6/src/mkmf/templates/{machine}.mk
 
 ```
+
+
+
 Note: The debug settings have been added to the appropriate files for machines **Hera** and **Cheyenne**. Developers working on other platforms can use these as templates for porting the debug settings to other platforms. If a new platform has debug support added, please create an issue and an accompanying PR in the ufs-s2s-model repository so that these can be made available to the wider community.
 
 
