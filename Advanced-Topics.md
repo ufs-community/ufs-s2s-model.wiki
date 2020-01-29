@@ -1,6 +1,6 @@
 ## Debug mode
 
-When troubleshooting MPI applications when using Intel MPI, the debug versions of the Intel MPI library should be used. Adding _-link_mpi=dbg_ (or _-link_mpi=dbg_mt_ for multi-threaded applications) to FFLAGS_DEBUG allows the wrappers use the debug versions of the MPI library.
+When troubleshooting MPI applications using Intel MPI, the debug versions of the Intel MPI library should be used. Adding _-link_mpi=dbg_ (or _-link_mpi=dbg_mt_ for multi-threaded applications) to FFLAGS_DEBUG allows the wrappers use the debug versions of the MPI library.
 
 #### Use ESMF in debug mode
 
@@ -82,15 +82,13 @@ The PET layout for each component then needs to be adjusted consistent with the 
 
 ## Profiling Timing Across Components 
 
-To print out text summary of output timings, use the following two environment variables to turn on the profile summary output:
+To check run times of different components for load balancing, the following two environment variables must be set:
 
 <pre>
 export ESMF_RUNTIME_PROFILE=ON
 export ESMF_RUNTIME_PROFILE_OUTPUT=SUMMARY
 </pre>
 
-This will print out a file ESMF_Profile.summary which is a text file that will give you timing information.  See the [ESMF Reference Manual ](http://www.earthsystemmodeling.org/esmf_releases/last_built/ESMF_refdoc/node6.html#SECTION060132200000000000000) for more details. 
-
-For ufs-s2s-model and NEMSCompsetRun the environment variables should be added (or uncommented) in the fv3cpld_prep section of [compsets/fv3mom6cice5.input](https://github.com/ufs-community/ufs-s2s-model/blob/develop/compsets/fv3mom6cice5.input#L35). Then in the run directory <path>/rtgen.*/tmp/<test directory>/ there will be a file ESMF_Profile.summary which can be used to check run times of different components for load balancing.
+For ufs-s2s-model and NEMSCompsetRun the environment variables should be added (or uncommented) in the fv3cpld_prep section of [compsets/fv3mom6cice5.input](https://github.com/ufs-community/ufs-s2s-model/blob/develop/compsets/fv3mom6cice5.input#L35). This will produce the ESMF_Profile.summary in the run directory rtgen.*/tmp/test_directory which will give you timing information for the run. See the [ESMF Reference Manual ](http://www.earthsystemmodeling.org/esmf_releases/last_built/ESMF_refdoc/node6.html#SECTION060132200000000000000) for more details. 
 
 Note, your job must complete for the summary table to be written so make sure to adjust the wall clock or runtime. 
