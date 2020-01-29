@@ -71,13 +71,13 @@ layout = INPES, JNPES is the layout of pets on each task in the x & y directions
 ntiles is the number of tiles, typically 6 (input.nml)
 quilting true/false variable to use writer cores for FV3GFS (model_configure)
 write_groups is the number of write groups for FV3GFS (model_configure)
-write_tasks_per_group is the number of tasks per FV3GFS write group (model_configure)
+write_tasks_per_group is the number of tasks per FV3GFS write group, a multiple of ntiles (model_configure)
 ```
 The number of FV3 tasks is then given by:
 ```
 (INPES x JNPES x 6) + (write_groups x write_tasks_per_group)
 ```
-The PET layout for each component then needs to be adjusted consistent with the _TASKS_. The default values are set in compsets/MACHINEID.input (e.g. default_cpl in compsets/hera.input). If the number of PEs for FV3 is changed, non-default values consistent with the total number of tasks will need to be added to the appropriate compset test. Copy the values from default_cpl and insert into the compset, changing values where needed to be consistent with the number of FV3 tasks.
+The PET layout for each component then needs to be adjusted consistent with the _TASKS_. The default values are set in compsets/MACHINEID.input (e.g. default_cpl in compsets/hera.input). If the number of PEs for FV3 is changed, non-default values consistent with the total number of tasks will need to be added to the appropriate compset test. Copy the values from default_cpl and insert into the compset, changing values where needed to be consistent with the number of FV3 tasks. Typically, the mediator is given the number of FV3 tasks, not considering the the write tasks. For example, if INPESxJNPESxntiles = 3x8x6 = 144 then the mediator is given 144 tasks and FV3 will be given 144 plus the number of write tasks.
 
 
 ## Profiling Timing Across Components 
