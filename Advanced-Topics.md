@@ -4,13 +4,23 @@ When troubleshooting MPI applications using Intel MPI, the debug versions of the
 
 #### Use ESMF in debug mode
 
-The correct module file must be loaded. The module file location can be found by looking in the conf/before_components.mk file at the CHOSEN_MODULE variable. For computing system **Hera**, the location is modulefiles/hera.intel/fv3_coupled. To use ESMF in debug mode, change
+The correct module file must be loaded. The module file location can be found by looking in the conf/before_components.mk file at the CHOSEN_MODULE variable. For computing system **Hera**, the location is modulefiles/hera.intel/fv3_coupled. To use ESMF in debug mode on **Hera**, change
 ```
 module load esmf/8.0.0
 ```
 to
 ```
 module load esmf/8.0.0g
+```
+
+On Cheyenne, in modulefiles/cheyenne.intel/fv3_coupled change
+```
+module load esmf/8.0.0
+```
+to
+```
+module load esmf_libs/8.0.0
+module load esmf-8.0.0-ncdfio-mpi-g
 ```
 
 #### Compiling in debug mode
