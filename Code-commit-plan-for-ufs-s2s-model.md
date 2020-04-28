@@ -2,14 +2,15 @@ To align with the Coupled System Benchmark plan, corresponding code commits are 
 
 20200515: 
 - transition to CCPP
+- Ocean-wave coupling
 - transition to rt.sh
-- Orion/P2 porting
-Code could be used for s2s Benchmark4 tag when ocean-wave is added
+- Orion/P2 porting  
+Code is ready for s2s Benchmark4. 
 
 20200615:
 - transition to CMEPS, CMEPS based regression test will be set up
 - CMEPS evaluation
-- Disable NEMS RT.
+- Disable NEMS RT
 
 20200715:
 - atm inline post, 
