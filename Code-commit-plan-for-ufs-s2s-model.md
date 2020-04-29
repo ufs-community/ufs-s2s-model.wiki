@@ -4,7 +4,8 @@ To align with the Coupled System Benchmark plan, corresponding code commits are 
 - transition to CCPP
 - Ocean-wave coupling
 - transition to rt.sh
-- Orion/P2 porting  
+- Orion porting
+- wcoss phase2 porting  
 Code is ready for s2s Benchmark4. 
 
 20200615:
