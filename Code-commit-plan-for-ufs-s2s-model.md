@@ -1,4 +1,4 @@
-To align with the Coupled System Benchmark plan, corresponding code commits are scheduled for model infrastructure development and component updates for May, 2020 - Sept, 2020. Additional code updates may come at any time, the schedule will be adjusted according to the code readiness.
+To align with the Coupled System Benchmark plan, corresponding code commits are scheduled for model infrastructure development and component updates for May, 2020 - Sept, 2020. Additional code updates may come at any time, the schedule are subject to change according to the code readiness.
 
 20200515: 
 - transition to CCPP
