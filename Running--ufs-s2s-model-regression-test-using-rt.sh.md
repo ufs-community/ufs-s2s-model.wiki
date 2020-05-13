@@ -1,5 +1,3 @@
-# Running ufs-s2s-model regression test using rt.sh
-
 Minsuk Ji (Minsuk.Ji@noaa.gov), Jun Wang, Dusan Jovic
 
 ## Shell script-based Regression Test: rt.sh
