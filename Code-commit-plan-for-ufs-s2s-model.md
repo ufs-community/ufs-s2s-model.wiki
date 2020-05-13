@@ -17,6 +17,7 @@ Code is ready for s2s Benchmark4.
 - atm inline post, 
 - atm compressed history files with parallel netcdf
 - GFSv16 physics
+- CICE6
 - stochastic physics RT test
 
 20200815:
@@ -24,7 +25,6 @@ Code is ready for s2s Benchmark4.
 - fractional grid in CMEPS
 - gcycle is updated in atm to allow fractional grid
 
-Code could be used for s2s Benchmark 5 when CICE6 is added
 
 20200915: 
 - tie 1 machine support jet/gaea
