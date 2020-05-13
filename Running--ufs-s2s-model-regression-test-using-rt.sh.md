@@ -16,7 +16,7 @@ rt.sh calls:
 * detect_machine.sh
 * compile.sh, compile.sh calls GNUmakefile
 * run_test.sh, run_test.sh calls rt_fv3.sh, rt_fv3.sh calls rt_utils.sh
-* run_tests.sh uses following input file: 
+* run_tests.sh uses following input files: 
      * rt.conf
      * default_vars.sh
      * \<test-name\>
@@ -36,15 +36,15 @@ rt.sh calls:
 
 ## Input Files: 1) rt.conf
 * rt.conf: specify compile and run cases corresponding to ../compsets/all.input
-* COMPILE: specify <appBuilder-name> located in ../
-* RUN: specify <test-name> located in tests/
+* COMPILE: specify \<appBuilder-name\> located in ../
+* RUN: specify \<test-name\> located in tests/
 * Each row is processed sequentially
 * Workflow managers: RUN depends on preceding COMPILE. Currently, only one COMPILE at a time (cf. ufs-weather-model)
 
 ## Input Files: 2) tests\/\<test-name\>
 * Two levels to set simulation parameters
      * default_vars.sh sets default values, similar to cpl_defaults in ../compsets/fv3mom6cice5.input
-     * <test-name> overrides default values, adds test-specific parameters, e.g., 
+     * \<test-name\> overrides default values, adds test-specific parameters, e.g., 
          * SYEAR=2013, FHMAX=24, FDIAG=6, WLCLK=30
 * Set environment variables that are passed onto various template files in ../parm/
      * input.*.nml.IN
@@ -75,7 +75,7 @@ rt.sh calls:
     * Orion: /work/noaa/stmp/${USER}/stmp/${USER}/S2S_RT/REGRESSION_TEST_INTEL
 
 ## Build
-* Triggered by COMPILE row in rt.conf with specified <appBuilder-name>
+* Triggered by COMPILE row in rt.conf with specified \<appBuilder-name\>
 * As in NEMSCompsetRun, build is done using GNUmakefile in ../NEMS/
 * compile.sh is a simple wrapper around GNUmakefile to interface with rt.sh
     * $ ./compile.sh coupledFV3_CCPP_MOM6_CICE
@@ -134,12 +134,12 @@ rt.sh calls:
 * You have generated new baseline
 * You want to compare all your subsequent tests against the new baseline
 * ./rt.sh -m -f OR ./rt.sh -m -l my_test.conf
-* Internally, -m flag sets RTPWD=${NEW_BASELINE}
+* Internally, -m flag sets RTPWD=\$\{NEW_BASELINE\}
 
 ## Add a New Test
 * Configuration files (select, or copy and modify):
     * rt.conf
-    * tests/<test-name>
+    * tests\/\<test-name\>
     * tests/fv3_conf/<run-setup-name>
     * ../parm/input.*.nml.IN
     * ../parm/nems.configure.*.IN
