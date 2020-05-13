@@ -1,4 +1,5 @@
-Minsuk Ji (Minsuk.Ji@noaa.gov), Jun Wang, Dusan Jovic
+Minsuk Ji (Minsuk.Ji@noaa.gov), Jun Wang, Dusan Jovic  
+[google slide](https://docs.google.com/presentation/d/11xOmKCm2KIe6W4szvIGsFQaEbqNb6UtLmD-eYAflrZY/edit?ts=5ebad190#slide=id.g8505e1abe5_0_10)
 
 ## Shell script-based Regression Test: rt.sh
 - Set of simple shell script files and input files
