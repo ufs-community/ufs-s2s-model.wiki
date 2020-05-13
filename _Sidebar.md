@@ -4,7 +4,7 @@
 
 **[[Getting Started|https://github.com/ufs-community/ufs-s2s-model/wiki/Getting-Started]]**
 
-**[[Running regression test|https://github.com/ufs-community/ufs-s2s-model/wiki/How-to-run-regression-test-in-ufs-s2s-model]]**
+**[[Running regression test|https://github.com/ufs-community/ufs-s2s-model/wiki/Running--ufs-s2s-model-regression-test-using-rt.sh]]**
 
 **[[Participating in the Development Process (Under Construction) |https://github.com/ufs-community/ufs-s2s-model/wiki/Participating-in-the-Development-Process]]**
 
