@@ -1,4 +1,4 @@
-To align with the Coupled System Benchmark plan, corresponding code commits are scheduled for model infrastructure development and component updates for May, 2020 - Sept, 2020. Additional code updates may come at any time, the schedule are subject to change according to the code readiness.
+To align with the Coupled System Benchmark plan, corresponding code commits are scheduled for model infrastructure development and component updates for May, 2020 - Sept, 2020. Additional code updates may come at any time, the schedule are subject to change according to the code readiness. The items listed under each month are the targeted commits in no particular order.   
 
 20200515: 
 - transition to CCPP
@@ -25,10 +25,9 @@ Code is ready for s2s Benchmark4.
 - fractional grid in CMEPS
 - gcycle is updated in atm to allow fractional grid
 
-
 20200915: 
 - tie 1 machine support jet/gaea
-- reproducibility test (utest)
+- CI test
 
 20201015:
 - cmake build
