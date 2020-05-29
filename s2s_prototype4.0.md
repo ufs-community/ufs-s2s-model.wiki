@@ -3,24 +3,23 @@ tag is created on 20200518
 
 This tag is made for ufs-s2s-model prototype 4 with new capabilities of:
 1) Using CCPP gfsphysics
-2) wave coupling of two way to atmosphere, two way to ocean and one way to ice 
+2) Enabling wave coupling: two way to atmosphere, two way to ocean and one way to ice 
 
 ### Major updates (compared to benchmark 3.1):
 * FV3
     * exports water-only fluxes on ocean points to mediator for coupling with ocean 
     * Uses Common Community Physics Package (CCPP) gfs physics
-    * With option to run two way coupled with wave through roughness on ocean points
-    * with Updates for the new surface thermal roughness scheme
+    * Adds option to run two way coupled with wave through roughness on ocean points
+    * Updates for the new surface thermal roughness scheme
     * Lake temperature is updated to climatology in FV3 rather than nearest ocean point
  
 * MOM6
     * Enable two way ocean-wave coupling, use Langmuir mixing from wave when ocean wave coupling enabled
     * Merge with GFDL dev/master 20200401
-    * Fix the restart reproducibility issue
     * Fix thread-unsafe computations of advective tracer flux vertical sums
 
 * WW3
-    * Enable to coupled with atmosphere, ocean, and ice. It can receive 10 meter winds from atmosphere, ocean currents from ocean and ice concentration from ice. It can send surface roughness to atmosphere and Stokes drift to ocean
+    * Enable coupling with atmosphere, ocean, and ice. The wave model can receive 10 meter winds from atmosphere, ocean currents from ocean and ice concentration from ice. It can send surface roughness to atmosphere and Stokes drift to ocean
   
 * CICE5
     * No major updates
@@ -33,7 +32,7 @@ This tag is made for ufs-s2s-model prototype 4 with new capabilities of:
     * All the regression tests were changed from IPD gfsphysics to CCPP gfs physics
     * Script test rt.sh replaced NEMSCompsetRun
     * Two debug tests were added
-    * Benchmark tests were updated to march benchmark 4 tests.
+    * Benchmark tests were updated to match benchmark 4 tests.
     * Regression test was set up on Orion 
 
 Note: code was also ported to wcoss phase2 for benchmark 4 test. (see tag s2s_prototyep4.0_phase2)
