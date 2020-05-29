@@ -20,7 +20,7 @@ This tag is made for ufs-s2s-model prototype 4 with new capabilities of:
     * Fix thread-unsafe computations of advective tracer flux vertical sums
 
 * WW3
-    * Enable to coupled with atmosphere, ocean, and ice. It can receive 10 meter winds from atmosphere, ocean currents from ocean  and ice concentration from ice. It can send surface roughness to atmosphere and stokes shift to ocean
+    * Enable to coupled with atmosphere, ocean, and ice. It can receive 10 meter winds from atmosphere, ocean currents from ocean and ice concentration from ice. It can send surface roughness to atmosphere and Stokes drift to ocean
   
 * CICE5
     * No major updates
