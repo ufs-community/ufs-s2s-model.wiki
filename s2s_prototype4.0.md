@@ -41,7 +41,7 @@ Note: code was also ported to wcoss phase2 for benchmark 4 test. (see tag s2s_pr
 ### Benchmark test setting: 
 
 * FV3: C384L64 with CCPP suite file FV3_GFS_v15p2_coupled. input oro_data file is updated with lake fraction and lake depth fields added to identify lake points from ocean. 
-* MOM6: ¼ degree tripolar grid, 75 hybrid levels. OM4 MOM6 physics [Adcroft, et al. 2019]
+* MOM6: ¼ degree tripolar grid, 75 hybrid levels. OM4 MOM6 physics [Adcroft, et al. 2019]. Three bands of Stokes drift are used.
 * CICE5: ¼ degree tripolar grid same as MOM6 
 * WW3: ½ degree regular lat/lon grid, current operational WW3 physics.
 * Run sequence:
