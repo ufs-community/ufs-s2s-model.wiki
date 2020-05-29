@@ -1,4 +1,4 @@
-## s2s_prototyep4.0  
+## s2s_prototype4.0  
 tag is created on 20200518
 
 This tag is made for ufs-s2s-model prototype 4 with new capabilities of:
