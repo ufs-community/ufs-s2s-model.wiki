@@ -20,6 +20,8 @@ This tag is made for ufs-s2s-model prototype 4 with new capabilities of:
 
 * WW3
     * Enable coupling with atmosphere, ocean, and ice. The wave model can receive 10 meter winds from atmosphere, ocean currents from ocean and ice concentration from ice. It can send surface roughness to atmosphere and Stokes drift to ocean
+    * Updates for restart reproducibility with two way fv3-wav
+    * Bug fix for threading and scalability improvement from GFS.v16
   
 * CICE5
     * No major updates
