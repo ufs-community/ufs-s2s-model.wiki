@@ -30,7 +30,6 @@
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]
 
-* [CMEPS documentation](https://escomp.github.io/CMEPS/versions/master/html/index.html)
 
 _Applications (include workflow)_
 * [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
