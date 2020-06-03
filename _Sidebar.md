@@ -8,6 +8,10 @@
 
 **[[Participating in the Development Process (Under Construction) |https://github.com/ufs-community/ufs-s2s-model/wiki/Participating-in-the-Development-Process]]**
 
+**Developer Information**  
+1. [Running regression test](https://github.com/ufs-community/ufs-s2s-model/wiki/Running--ufs-s2s-model-regression-test-using-rt.sh)
+2. [Description of model tags](https://github.com/ufs-community/ufs-s2s-model/wiki/Description-of-model-tags)
+
 **[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
 
 1. [Debug mode](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#debug-mode)
