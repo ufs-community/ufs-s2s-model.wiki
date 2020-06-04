@@ -1,5 +1,6 @@
 Tag information:
 
+Jan, 2020:
 * v3.1
 
 May, 2020:
