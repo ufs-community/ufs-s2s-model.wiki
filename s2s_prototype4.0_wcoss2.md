@@ -1,3 +1,5 @@
+This tag was created on 5/22/2020.
+
 This tag contains code changes to run s2s_prototype4.0 on wcoss phase2 machine.
 
 For the detailed code updates in s2s_prototype4.0, please check:
