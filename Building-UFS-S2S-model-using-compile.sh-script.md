@@ -7,7 +7,7 @@
   - Or, `make app=*.appBuilder build`
 - Compile.sh method
   - Does not require `*.appBuilder` file
-  - Located in `ufs-s2s-model/tests`
+  - Located in `ufs-s2s-model/tests/`
 - Both methods parse build options and pass them onto GNUmakefile
 
 ## Stand-alone usage
@@ -57,3 +57,20 @@
   - clean before & after build
 
 ## Usage with rt.sh (regression testing script, see [rt.sh](https://github.com/ufs-community/ufs-s2s-model/wiki/Running--ufs-s2s-model-regression-test-using-rt.sh))
+- All args except `target` (arg 2) and `make_opt` (arg 3) are specified by `rt.sh`
+- Define a row in `ufs-s2s-model/tests/rt.conf` that starts with COMPILE
+- Specify arg 2 in the fourth column (with delimiter | ) of `rt.conf`
+- Specify arg 3 in the second column (with delimiter | ) of `rt.conf`
+- Examples:
+
+`COMPILE | CCPP=Y SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled MOM6=Y CICE=Y                 |  | hera.intel  | fv3 |`
+
+`COMPILE | CCPP=Y SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled MOM6=Y CICE=Y WW3=Y           |  | hera.intel  | fv3 |`
+
+`COMPILE | CCPP=Y DEBUG=Y SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled MOM6=Y CICE=Y         |  | hera.intel  | fv3 |`
+
+`COMPILE | CCPP=Y SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled MOM6=Y CICE=Y CMEPS=Y         |  | hera.intel  | fv3 |`
+
+`COMPILE | CCPP=Y SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled MOM6=Y CICE=Y WW3=Y CMEPS=Y   |  | hera.intel  | fv3 |`
+
+`COMPILE | CCPP=Y DEBUG=Y SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled MOM6=Y CICE=Y CMEPS=Y |  | orion.intel | fv3 |`
