@@ -7,7 +7,7 @@
 **[[Participating in the Development Process (Under Construction) |https://github.com/ufs-community/ufs-s2s-model/wiki/Participating-in-the-Development-Process]]**
 
 **Developer Information**
-1. [Building model](https://github.com/ufs-community/ufs-s2s-model/wiki/Building-ufs-s2s-model-using-compile.sh)
+1. [Building model](https://github.com/ufs-community/ufs-s2s-model/wiki/Building-UFS-S2S-model-using-compile.sh-script)
 2. [Running regression test](https://github.com/ufs-community/ufs-s2s-model/wiki/Running--ufs-s2s-model-regression-test-using-rt.sh)
 3. [Description of model tags](https://github.com/ufs-community/ufs-s2s-model/wiki/Description-of-model-tags)
 
