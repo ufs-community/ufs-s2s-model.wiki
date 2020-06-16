@@ -56,4 +56,4 @@
   - `fcst.exe` generated
   - clean before & after build
 
-## Usage with rt.sh (regression testing script)
+## Usage with rt.sh (regression testing script, see [rt.sh](https://github.com/ufs-community/ufs-s2s-model/wiki/Running--ufs-s2s-model-regression-test-using-rt.sh))
