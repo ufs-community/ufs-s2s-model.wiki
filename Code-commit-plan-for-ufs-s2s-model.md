@@ -10,13 +10,12 @@ To align with the Coupled System Benchmark plan, corresponding code commits are 
 Benchmark 4 tags: [s2s_prototype4.0](https://github.com/ufs-community/ufs-s2s-model/wiki/s2s_prototype4.0) and s2s_prototype4.0_wcoss (created on 5/18/2020)
 
 20200615:
+- fractional grid in CCPP
 - transition to CMEPS, CMEPS based regression test will be set up
 - CMEPS evaluation
-- Disable NEMS RT
 
 20200715:
-- atm inline post, 
-- atm compressed history files with parallel netcdf
+- Disable NEMS RT
 - GFSv16 physics
 - CICE6
 - stochastic physics RT test
