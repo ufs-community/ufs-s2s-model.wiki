@@ -9,4 +9,5 @@
 | Minsuk |[#132](https://github.com/ufs-community/ufs-s2s-model/issues/132) | [#133](https://github.com/ufs-community/ufs-s2s-model/pull/133) | 7/15 | Done | |
 | Denise |[#134](https://github.com/ufs-community/ufs-s2s-model/issues/134) | [#141](https://github.com/ufs-community/ufs-s2s-model/pull/141) | 7/16 | Done |Set default resolution with variables in tests  |
 | Minsuk |[#139](https://github.com/ufs-community/ufs-s2s-model/issues/139) | [#140](https://github.com/ufs-community/ufs-s2s-model/pull/140) | 7/16 | Done |rt.sh bug fix and simultaneous ecflow runs |
-| Bin | [#113](https://github.com/ufs-community/ufs-s2s-model/issues/113) | [#144](https://github.com/ufs-community/ufs-s2s-model/pull/144) |  7/23 | | Update s2s with the latest components using FMS tag 2019.01.03 |
+| Bin | [#113](https://github.com/ufs-community/ufs-s2s-model/issues/113) | [#144](https://github.com/ufs-community/ufs-s2s-model/pull/144) |  7/23 | Done | Update s2s with the latest components using FMS tag 2019.01.03. Branch 'prototype4.1' is created.|
+| Minsuk | | [#147](https://github.com/ufs-community/ufs-s2s-model/pull/147) | |  | Modify rt.sh to consolidate multiple test files for 35-day tests |
