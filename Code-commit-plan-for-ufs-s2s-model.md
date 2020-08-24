@@ -18,30 +18,37 @@ CMEPS tag: [ufss2s_cmeps_v0.6](https://github.com/ufs-community/ufs-s2s-app/wiki
 
 20200715:
 - CMEPS evaluation
-- fractional grid in CMEPS
-- transition to CICE6
-- MOM6 update to latest GFDL version
-- MOM6 updates for FMS 2020.02 
+- FMS update to 2019.01.03
+- GFSv16 physics updates
+- MOM6 updates for FMS 2019.01.03 
+- MOM6 update to latest GFDL version  
+
+CMEPS tag: [ufss2s_cmeps_v0.7](https://github.com/ufs-community/ufs-s2s-model/releases/tag/ufss2s_cmeps_v0.7) (created on 7/10/2020)
 
 20200815:
 - Disable NEMS RT
-- MOM6 updates for FMS 2020.02 
-- GFSv16 physics update
 - Evaluation of CICE6 vs CICE5
+- fix atm-ww3 coupling issue
+- add fractional grid code changes
 
 
 20200915: 
-- stochastic physics RT test
-- gcycle is updated in atm to allow fractional grid
+- Transition to CICE6
+- Test fractional grid in s2s
 - Update RT with GFSv16 physics package 
+- Test s2s with different resolution ICs
 
 20201015:
 - cmake build
+- gcycle is updated in atm to allow fractional grid
+- Performance tuning for benchmark 5
+- Merge ufs-weather and ufs-s2s repo
 
 
 20201115:
 - tie 1 machine support jet/gaea
 - CI test
+- Setting up test case for GFSv17
 
 
 
