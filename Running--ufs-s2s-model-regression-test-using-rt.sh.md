@@ -82,8 +82,8 @@ rt.sh calls:
     * $ ./compile.sh coupledFV3_CCPP_MOM6_CICE
     * make app=coupledFV3_CCPP_MOM6_CICE build
 * If you prefer to build exe file separately (i.e., w/o rt.sh), place a copy in ufs-s2s-model/tests
-    * $ cp ../NEMS/exe/NEMS.x fv3_mom6_cice_0.exe
-    * $ cp ../NEMS/src/conf/modules.nems modules.fv3_mom6_cice_0
+    * $ cp ../NEMS/exe/NEMS.x fcst_0.exe
+    * $ cp ../NEMS/src/conf/modules.nems modules.fcst_0
 * If you want to reuse your exe, keep a copy with a different name
 
 ## rt.sh Usage
