@@ -153,8 +153,8 @@ rt.sh calls:
 
 ## Already have an Executable File
 * Remove COMPILE row in rt.conf
-* $ cp ../NEMS/exe/NEMS.x fv3_mom6_cice_0.exe
-* $ cp ../NEMS/src/conf/modules.nems modules.fv3_mom6_cice_0
+* $ cp ../NEMS/exe/NEMS.x fcst_0.exe
+* $ cp ../NEMS/src/conf/modules.nems modules.fcst_0
     * This module file needs to be identical to the one you used for build
 * $ ./rt.sh -f
 * This approach does not work with workflow managers because RUN depends on COMPILE
