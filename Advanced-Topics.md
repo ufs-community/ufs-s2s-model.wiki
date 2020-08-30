@@ -99,6 +99,6 @@ export ESMF_RUNTIME_PROFILE=ON
 export ESMF_RUNTIME_PROFILE_OUTPUT=SUMMARY
 </pre>
 
-For ufs-s2s-model and NEMSCompsetRun the environment variables should be added to the file ufs-s2s-model/tests/fv3_conf/fv3_slurm.IN_<platform> where platform is Hera, Orion, etc. This will produce the ESMF_Profile.summary in the run directory directory which will give you timing information for the run. See the [ESMF Reference Manual ](http://www.earthsystemmodeling.org/esmf_releases/last_built/ESMF_refdoc/node6.html#SECTION060132200000000000000) for more details. 
+For ufs-s2s-model, the environment variables should be added to the file ufs-s2s-model/tests/fv3_conf/fv3_slurm.IN_<platform> where platform is Hera, Orion, etc. This will produce the ESMF_Profile.summary in the run directory directory which will give you timing information for the run. See the [ESMF Reference Manual ](http://www.earthsystemmodeling.org/esmf_releases/last_built/ESMF_refdoc/node6.html#SECTION060132200000000000000) for more details. 
 
 Note, your job must complete for the summary table to be written so make sure to adjust the wall clock or runtime. 
