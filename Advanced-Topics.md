@@ -99,6 +99,16 @@ export ESMF_RUNTIME_PROFILE=ON
 export ESMF_RUNTIME_PROFILE_OUTPUT=SUMMARY
 </pre>
 
-For ufs-s2s-model, the environment variables should be added to the file ufs-s2s-model/tests/fv3_conf/fv3_slurm.IN_\<platform\> where platform is Hera, Orion, etc. This will produce the ESMF_Profile.summary in the run directory which will give you timing information for the run. See the [ESMF Reference Manual ](http://www.earthsystemmodeling.org/esmf_releases/last_built/ESMF_refdoc/node6.html#SECTION060132200000000000000) for more details. 
+For ufs-s2s-model, the environment variables should be added to the file ufs-s2s-model/tests/fv3_conf/fv3_slurm.IN_\<platform\> where platform is Hera, Orion, etc. This will produce the ESMF_Profile.summary in the run directory which will give you timing information for the run. See the [ESMF Reference Manual ](http://www.earthsystemmodeling.org/esmf_releases/last_built/ESMF_refdoc/node6.html#SECTION060132200000000000000) for more details.
+
+The ESMF_Profile.summary can also include MPI functions to indicate how much time is spent inside communication calls. To use this feature, modify the file ufs-s2s-model/tests/fv3_conf/fv3_slurm.IN_\<platform\> to set the environment variable for the location of mpi profiling preload script, and include the script in srun command. See the [ESMF Reference Manual](https://esmf-org.github.io/dev_docs/ESMF_refdoc/node6.html#SECTION060132400000000000000) for more details:
+
+<pre>
+# set location of mpi profiling preload script
+export ESMF_PRELOAD=${ESMFMKFILE/esmf.mk/preload.sh}
+
+# include preload script before forecast executable in srun command
+srun --label -n @[TASKS] $ESMF_PRELOAD ./fcst.exe
+</pre>
 
 Note, your job must complete for the summary table to be written so make sure to adjust the wall clock or runtime. 
