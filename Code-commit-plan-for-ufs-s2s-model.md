@@ -28,24 +28,28 @@ CMEPS tag: [ufss2s_cmeps_v0.7](https://github.com/ufs-community/ufs-s2s-model/re
 20200815:
 - Disable NEMS RT
 - Evaluation of CICE6 vs CICE5
-- fix atm-ww3 coupling issue
 - add fractional grid code changes
 
-
 20200915: 
-- Transition to CICE6
-- Test fractional grid in s2s
-- Update RT with GFSv16 physics package 
-- Test s2s with different resolution ICs
+- Transition to CICE6,  freezing temperature is now salinity dependent (corresponding change is made in cice5 for CICE5/CICE6 comparison)
+- Bring GFSv16 computation performance update to s2s, and update libs to netcdf 4.7.4 and ESMF810bs27
+- fixing the atm-wav coupling issues on coast line and temperature change on ice points 
+
+Tag: [s2s_prototype5.0](https://github.com/ufs-community/ufs-s2s-model/releases/tag/s2s_prototype5.0) (created on 7/10/2020)
 
 20201015:
 - cmake build
-- gcycle is updated in atm to allow fractional grid
+- Test fractional grid in s2s
+- Update RT with GFSv16 physics package 
 - Performance tuning for benchmark 5
+
+20201115:
+- Test s2s with different resolution ICs
+- gcycle is updated in atm to allow fractional grid
 - Merge ufs-weather and ufs-s2s repo
 
 
-20201115:
+20201215:
 - tie 1 machine support jet/gaea
 - CI test
 - Setting up test case for GFSv17
