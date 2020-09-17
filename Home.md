@@ -16,10 +16,11 @@ Each of the components has its own repository. All the repositories are currentl
 |- GFDL_atmos_cubed_sphere| [https://github.com/NOAA-EMC/GFDL_atmos_cubed_sphere](https://github.com/NOAA-EMC/GFDL_atmos_cubed_sphere)|
 |- ccpp-framework| [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
 |- ccpp-physics| [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
-|MOM6        |              [https://github.com/NOAA-EMC/MOM6-interface](https://github.com/NOAA-EMC/MOM6-interface)|
-|-src/MOM6 | [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
-|-src/mkmf | [https://github.com/NOAA-EMC/mkmf](https://github.com/NOAA-EMC/mkmf)
-|CICE5       |              [https://github.com/NOAA-EMC/CICE5](https://github.com/NOAA-EMC/CICE5.git)|
+|WW3           | [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3) |
+|MOM6-interface/MOM6        |              [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
+|MOM6-interface/mkmf | [https://github.com/NOAA-EMC/mkmf](https://github.com/NOAA-EMC/mkmf)|
+|CICE-interface/CICE       |              [https://github.com/NOAA-EMC/CICE](https://github.com/NOAA-EMC/CICE)|
+|CMEPS | [https://github.com/NOAA-EMC/CMEPS](https://github.com/NOAA-EMC/CMEPS) |
 |FMS         |              [https://github.com/NOAA-EMC/FMS](https://github.com/NOAA-EMC/FMS)|
 |NEMS        |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS.git)|
 |- NCEPLIBS-pyprodutil    |  [https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil](https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil)|
