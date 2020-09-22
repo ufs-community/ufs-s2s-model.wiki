@@ -1,5 +1,8 @@
 Tag information:
 
+September, 2020
+* [Prototype_5.0](https://github.com/ufs-community/ufs-s2s-model/releases/tag/s2s_prototype5.0)
+
 July, 2020:
 * [ufss2s_cmeps_v0.7](https://github.com/ufs-community/ufs-s2s-model/wiki/ufss2s_cmeps_v0.7)
 
