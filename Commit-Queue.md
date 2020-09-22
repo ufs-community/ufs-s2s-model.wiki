@@ -6,4 +6,4 @@
 | Jessica| | [#171](https://github.com/ufs-community/ufs-s2s-model/pull/171)  |  |  | Update WW3 for Prototype 5|
 | Denise|[#159](https://github.com/ufs-community/ufs-s2s-model/issues/159) | [#160](https://github.com/ufs-community/ufs-s2s-model/pull/160) |   | | Replace cice5 with cice6 in ufs-s2s-model |
 | Shan| |  |   | | Adding fractional-grid tests in ufs-s2s-model |
-| Bin|[#174](https://github.com/ufs-community/ufs-s2s-model/issues/174) | |   | | Update Hera and Orion module files to use hpc-stack libraries |
+| Bin|[#174](https://github.com/ufs-community/ufs-s2s-model/issues/174) | [#191](https://github.com/ufs-community/ufs-s2s-model/pull/191)| 9/23  | | Update module files to use hpc-stack libraries |
