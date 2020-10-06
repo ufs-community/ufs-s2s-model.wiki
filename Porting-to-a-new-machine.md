@@ -1,3 +1,7 @@
+## Prerequisites
+-  NCEPLIBS and third party libraries need to be installed on the new platform
+-  An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files#diff-d5a6f6c488061ae89c0bc5bf95df88ad)
+ 
 ## Files to be changed/added
 ### S2S
 - `modulefiles/<machine>.<compiler>/fv3`
