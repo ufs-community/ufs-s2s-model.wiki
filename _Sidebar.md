@@ -11,7 +11,6 @@
 2. [Running regression test](https://github.com/ufs-community/ufs-s2s-model/wiki/Running--ufs-s2s-model-regression-test-using-rt.sh)
 3. [Description of model tags](https://github.com/ufs-community/ufs-s2s-model/wiki/Description-of-model-tags)
 4. [Commit queue](https://github.com/ufs-community/ufs-s2s-model/wiki/Commit-Queue)
-5. [Porting to a new machine](https://github.com/ufs-community/ufs-s2s-model/wiki/Porting-to-a-new-machine)
 
 **[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
 
@@ -20,6 +19,8 @@
 3. [Changing the number of PEs for FV3](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics/_edit#changing-the-number-of-pes-for-fv3)
 4. [Updating the MOM6-interface](https://github.com/ufs-community/ufs-s2s-model/wiki/Updating-the-MOM6-component)
 5. [Profile Timing across Components](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics/_edit#profiling-timing-across-components)
+6. [Porting to a new machine](https://github.com/ufs-community/ufs-s2s-model/wiki/Porting-to-a-new-machine)
+
 
 **[[Model Restart Files|https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files]]**
 
