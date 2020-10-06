@@ -4,6 +4,7 @@
 - `conf/configure.fv3.<machine>.<compiler>`
 - `tests/compile.sh`, if necessary
 - An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files) for `stampede.intel`
+- To compile, `cd tests` followed by `./compile.sh ../FV3 stampede.intel 'MAKE_OPT'`, see [here](https://github.com/ufs-community/ufs-s2s-model/wiki/Building-UFS-S2S-model-using-compile.sh-script)
 
 ### MOM6 (mkmf)
 - `MOM6-interface/mkmf/templates/<machine>-<compiler>.mk`
