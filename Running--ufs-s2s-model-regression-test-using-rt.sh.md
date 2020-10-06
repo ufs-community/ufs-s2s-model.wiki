@@ -1,6 +1,3 @@
-Minsuk Ji (Minsuk.Ji@noaa.gov), Jun Wang, Dusan Jovic  
-[google slide](https://docs.google.com/presentation/d/11xOmKCm2KIe6W4szvIGsFQaEbqNb6UtLmD-eYAflrZY/edit?ts=5ebad190#slide=id.g8505e1abe5_0_10)
-
 ## Shell script-based Regression Test: rt.sh
 - Set of simple shell script files and input files
 - Also used by ufs-weather-model
@@ -75,12 +72,11 @@ rt.sh calls:
     * Hera: /scratch1/NCEPDEV/stmp4/${USER}/S2S_RT/REGRESSION_TEST_INTEL
     * Orion: /work/noaa/stmp/${USER}/stmp/${USER}/S2S_RT/REGRESSION_TEST_INTEL
 
-## Build (compile.sh has changed. Please see: https://github.com/ufs-community/ufs-s2s-model/wiki/Building-UFS-S2S-model-using-compile.sh-script)
-* Triggered by COMPILE row in rt.conf with specified \<appBuilder-name\>
-* As in NEMSCompsetRun, build is done using GNUmakefile in ../NEMS/
+## Build
+* Triggered by COMPILE row in rt.conf with specified \<MAKE_OPT\>
+* Build is done using GNUmakefile in ../NEMS/
 * compile.sh is a simple wrapper around GNUmakefile to interface with rt.sh
-    * $ ./compile.sh coupledFV3_CCPP_MOM6_CICE
-    * make app=coupledFV3_CCPP_MOM6_CICE build
+    * See [here](https://github.com/ufs-community/ufs-s2s-model/wiki/Building-UFS-S2S-model-using-compile.sh-script) for details
 * If you prefer to build exe file separately (i.e., w/o rt.sh), place a copy in ufs-s2s-model/tests
     * $ cp ../NEMS/exe/NEMS.x fcst_0.exe
     * $ cp ../NEMS/src/conf/modules.nems modules.fcst_0
