@@ -11,7 +11,7 @@
 2. [Running regression test](https://github.com/ufs-community/ufs-s2s-model/wiki/Running--ufs-s2s-model-regression-test-using-rt.sh)
 3. [Description of model tags](https://github.com/ufs-community/ufs-s2s-model/wiki/Description-of-model-tags)
 4. [Commit queue](https://github.com/ufs-community/ufs-s2s-model/wiki/Commit-Queue)
-5. [Porting to a new machine](https://github.com/ufs-community/ufs-s2s-model/wiki/_porting)
+5. [Porting to a new machine](https://github.com/ufs-community/ufs-s2s-model/wiki/Porting)
 
 **[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
 
