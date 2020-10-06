@@ -1,14 +1,9 @@
-[google slide](https://docs.google.com/presentation/d/1JbV5e6WoRjvVglI_6QBkd9g6iB8s3Jo1C02H9ZY517s/edit#slide=id.p)
-
 ## Compile.sh for UFS-S2S-model
 - Build system continues to be GNUmakefile
-- Current method
-  - `NEMSAppBuilder app=*.appBuilder`
-  - Or, `make app=*.appBuilder build`
-- Compile.sh method
-  - Does not require `*.appBuilder` file
+- Compile.sh
+  - No longer requires `*.appBuilder` file
   - Located in `ufs-s2s-model/tests/`
-- Both methods parse build options and pass them onto GNUmakefile
+- Compile.sh parses build options and passes them onto GNUmakefile
 
 ## Stand-alone usage
 - `compile.sh path target [ make_opt [ name [ clean_before [ clean_after ]]]]`
