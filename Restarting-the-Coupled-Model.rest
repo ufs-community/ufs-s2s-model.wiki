@@ -101,3 +101,5 @@ Model Configure and fhrot
         restart_n = 24
         restart_option = nhours
         start_type = continue
+
+A sample list of restart files produced by ufs-s2s-model when run in the regression tests is provided `here <https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files>`_
