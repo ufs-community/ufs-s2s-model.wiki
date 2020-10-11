@@ -1,0 +1,79 @@
+************************************************************************************************
+The restart files are located at /scratch1/NCEPDEV/nems/emc.nemspara/RT/FV3-MOM6-CICE5 on Hera. 
+************************************************************************************************
+
+1. `FV3 restart files`_
+2. `MOM6 restart files`_
+3. `CICE restart files`_
+4. `CMEPS restart files`_
+
+
+FV3 restart files
+##################
+
+The restart files are:
+```
+coupler.res
+fv_core.res.nc
+fv_core.res.tile1.nc
+fv_core.res.tile2.nc
+fv_core.res.tile3.nc
+fv_core.res.tile4.nc
+fv_core.res.tile5.nc
+fv_core.res.tile6.nc
+fv_srf_wnd.res.tile1.nc
+fv_srf_wnd.res.tile2.nc
+fv_srf_wnd.res.tile3.nc
+fv_srf_wnd.res.tile4.nc
+fv_srf_wnd.res.tile5.nc
+fv_srf_wnd.res.tile6.nc
+fv_tracer.res.tile1.nc
+fv_tracer.res.tile2.nc
+fv_tracer.res.tile3.nc
+fv_tracer.res.tile4.nc
+fv_tracer.res.tile5.nc
+fv_tracer.res.tile6.nc
+phy_data.tile1.nc
+phy_data.tile2.nc
+phy_data.tile3.nc
+phy_data.tile4.nc
+phy_data.tile5.nc
+phy_data.tile6.nc
+sfc_data.tile1.nc
+sfc_data.tile2.nc
+sfc_data.tile3.nc
+sfc_data.tile4.nc
+sfc_data.tile5.nc
+sfc_data.tile6.nc
+```
+
+MOM6 restart files
+######################
+
+The restart files are:
+```
+MOM.res_1.nc
+MOM.res_2.nc
+MOM.res_3.nc
+MOM.res.nc
+```
+Note the actual number of files depends on MOM6 resolution. For 1 deg and 1/2 deg, there is a single MOM.res.nc restart file. For 1/4 deg, there are 4 MOM.res().nc files.
+
+CICE restart files
+######################
+
+```
+iced._timestamp_.nc
+ice.restart_file
+```
+where _timestamp_ is the model integration end time. The file name and path is stored in _ice.restart_file_ for use when restarting the model.
+
+CMEPS restart files
+######################
+
+The coupler restart file is:
+```
+ufs.s2s.cpl.r._timestamp_.nc
+rpointer.cpl
+```
+where _timestamp_ is the model integration end time. The file name and path is stored in _rpointer.cpl_ for use when restarting the model.
