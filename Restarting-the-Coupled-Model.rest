@@ -19,9 +19,9 @@ Restart Control Parameters and Settings
      - ``nems.configure``: **restart_n** and **restart_option**
      - 
    * - restart filenames
-     - intermediate restarts are named *timestamp.filename.nc*. Final restarts are named *filename.nc*
+     - checkpoint restarts are named *timestamp.filename.nc*. Final restarts are named *filename.nc*
      - *ufs.s2s.cpl.r.timestamp.nc*
-     - intermediate restarts are named *MOM.res.timestampX.nc*, where X=(none,_1,_2 etc) depending on file size. Final restarts are named *MOM.resX.nc* 
+     - checkpoint restarts are named *MOM.res.timestampX.nc*, where X=(none,_1,_2 etc) depending on file size. Final restarts are named *MOM.resX.nc* 
      - *iced_timestamp.nc*
      - 
    * - restart write location
