@@ -3,7 +3,7 @@ Restart Control Parameters and Settings
 ****************************************
 
 .. list-table:: 
-   :widths: 60 80 80 80 80 80
+   :widths: 80 80 80 80 80 80
    :header-rows: 1
    
    * - 
@@ -30,12 +30,55 @@ Restart Control Parameters and Settings
      - RESTART. Controlled in ``MOM_input_nml`` (located in input.nml) using **restart_output_dir** = 'RESTART/'
      - RESTART. Controlled in ``ice_in``, using **restart_dir** = ./RESTART
      - 
-   * - restart read location
+   * - input location for restart runs
      - INPUT
      - INPUT. Use *rpointer.cpl* in run directory to specify filename and location
      - INPUT. Use **restart_input_dir** in ``MOM_input_nml`` (located in input.nml) to specify location
      - INPUT. Use *ice.restart_file* in run directory to specify filename and location
      - 
+   * - input files for restart runs
+     - ::
+ 
+        coupler.res
+        fv_core.res.nc 
+        fv_core.res.tile[1-6].nc 
+        fv_srf_wnd.res.tile[1-6].nc 
+        fv_tracer.res.tile[1-6].nc 
+        phy_data.tile[1-6].nc 
+        sfc_data.tile[1-6].nc 
+
+     - ::
+
+        ufs.s2s.cpl.r.timestamp.nc
+        rpointer.cpl
+
+       where *timestamp* is the model integration end time. 
+       The file name and path is stored in *rpointer.cpl* for 
+       use when restarting the model.
+
+     - ::
+
+        MOM.res_1.nc
+        MOM.res_2.nc
+        MOM.res_3.nc
+        MOM.res.nc
+
+       Note the actual number of files depends on MOM6 resolution. 
+       For 1 deg and 1/2 deg, there is a single MOM.res.nc restart file. 
+       For 1/4 deg, there are 4 MOM.res().nc files.
+
+     - :: 
+
+        iced.timestamp.nc
+        ice.restart_file
+
+       where *timestamp* is the model integration end time. 
+       The file name and path is stored in *ice.restart_file* 
+       for use when restarting the model.
+
+     - ::
+
+
    * - restart trigger
      - Set **fhrot** as described below and set ``input.nml`` parameters::
        
@@ -101,5 +144,3 @@ Model Configure and fhrot
         restart_n = 24
         restart_option = nhours
         start_type = continue
-
-A sample list of restart files produced by ufs-s2s-model when run in the regression tests is provided `here <https://github.com/ufs-community/ufs-s2s-model/wiki/Model-Restart-Files>`_
