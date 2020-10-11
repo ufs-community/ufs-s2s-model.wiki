@@ -52,7 +52,7 @@ Restart Control Parameters and Settings
         ufs.s2s.cpl.r.timestamp.nc
         rpointer.cpl
 
-       where *timestamp* is the model integration end time. 
+       where *timestamp* is the time of the restart. 
        The file name and path is stored in *rpointer.cpl* for 
        use when restarting the model.
 
@@ -64,7 +64,7 @@ Restart Control Parameters and Settings
         MOM.res.nc
 
        Note the actual number of files depends on MOM6 resolution. 
-       For 1 deg and 1/2 deg, there is a single MOM.res.nc restart file. 
+       For 1 deg and 1/2 deg, there is a single *MOM.res.nc* restart file. 
        For 1/4 deg, there are 4 MOM.res().nc files.
 
      - :: 
@@ -72,7 +72,7 @@ Restart Control Parameters and Settings
         iced.timestamp.nc
         ice.restart_file
 
-       where *timestamp* is the model integration end time. 
+       where *timestamp* is the time of the restart. 
        The file name and path is stored in *ice.restart_file* 
        for use when restarting the model.
 
