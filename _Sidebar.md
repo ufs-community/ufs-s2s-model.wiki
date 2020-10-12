@@ -15,7 +15,7 @@
 **[[Advanced Topics|https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics]]**
 
 1. [Debug mode](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics#debug-mode)
-2. [Restarting the coupled model](https://github.com/ufs-community/ufs-s2s-model/wiki/Restarting-the-Coupled-Model)
+2. [Restarting the coupled model](https://github.com/ufs-community/ufs-s2s-model/wiki/Restarting-the-Coupled-Model#restart-control-parameters-and-settings)
 3. [Changing the number of PEs for FV3](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics/_edit#changing-the-number-of-pes-for-fv3)
 4. [Updating the MOM6-interface](https://github.com/ufs-community/ufs-s2s-model/wiki/Updating-the-MOM6-component)
 5. [Profile Timing across Components](https://github.com/ufs-community/ufs-s2s-model/wiki/Advanced-Topics/_edit#profiling-timing-across-components)
